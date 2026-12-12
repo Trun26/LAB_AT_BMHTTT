@@ -4,7 +4,7 @@
 
 - **Họ và tên:** Đào Quốc Trung
 - **MSSV:** 1150080121
-- **Lớp:** THMT
+- **Lớp:** 11_ĐH_THMT
 - **Môn học:** An toàn và Bảo mật hệ thống thông tin
 - **Bài thực hành:** LAB12 – Mã hóa đối xứng hiện đại
 
