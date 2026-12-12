@@ -1,4 +1,4 @@
-# LAB 2 – MÃ HÓA ĐỐI XỨNG HIỆN ĐẠI
+# LAB 12 – MÃ HÓA ĐỐI XỨNG HIỆN ĐẠI
 
 ## 1. Thông tin sinh viên
 
