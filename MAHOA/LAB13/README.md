@@ -6,7 +6,7 @@
 |---|---|
 | Họ và tên | Đào Quốc Trung |
 | MSSV | 1150080121 |
-| Lớp | THMT |
+| Lớp | 11_ĐH_THMT |
 | Môn học | An toàn và bảo mật hệ thống thông tin |
 | Bài thực hành | LAB 13 – Mã hóa khóa công khai |
 
