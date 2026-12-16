@@ -4,7 +4,6 @@
 
 - **Video demo YouTube:** https://youtu.be/-0s1TOIjSqI
 - **GitHub:** https://github.com/Trun26/LAB_AT_BMHTTT.git
-- **Thư mục bài thực hành:** https://github.com/Trun26/LAB_AT_BMHTTT/tree/main/MAHOA/LAB15
 
 ## 1. Thông tin sinh viên
 
